@@ -1,0 +1,11 @@
+numpy
+matplotlib
+opencv-python
+scikit-learn
+torch
+torchvision
+transformers
+anthropic
+jupyter
+pgmpy        # Bayesian networks (Unit 9 — TBNL/SAM3)
+networkx     # BN visualization
